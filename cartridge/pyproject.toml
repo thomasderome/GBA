@@ -1,0 +1,19 @@
+[project]
+name = "cartridge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "thomasderome", email = "thomas.derome@epitech.eu" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.5.1",
+]
+
+[project.scripts]
+cartridge = "cartridge:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
