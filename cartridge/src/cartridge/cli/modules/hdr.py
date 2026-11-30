@@ -1,5 +1,5 @@
-from hdr.dumper import Card_dumper
-from hdr.maker import Card_maker
+from core.hdr.dumper import Card_dumper
+from core.hdr.maker import Card_maker
 import click
 
 @click.group(name="hdr")
