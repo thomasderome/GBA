@@ -9,6 +9,9 @@ build:
 	arm-none-eabi-objcopy -O binary $(TARGET).elf $(TARGET).bin
 	$(CARTRIDGE) hdr gen -b $(TARGET).bin -o $(TARGET) -n $(NAME_HEADER)
 
+emu: build
+	$(CARTRIDGE) emu $(TARGET)
+
 clean:
 	rm -rf *.elf *.bin
 
