@@ -17,3 +17,5 @@ clean:
 
 fclean: clean
 	rm -rf $(TARGET)
+
+re: fclean build
