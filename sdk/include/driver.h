@@ -11,6 +11,10 @@
     #include <stdint.h>
     #include <stdbool.h>
 
+    #define WIDTH 160
+    #define HEIGHT 240
+    #define VRAM 0x06000000
+
 typedef uint16_t u16;
 typedef uint32_t u32;
 typedef int16_t i16;
