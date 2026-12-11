@@ -15,9 +15,10 @@ debug:
 
 emu: build
 	$(CARTRIDGE) emu --rom $(TARGET) -s
+	rm -rf saves
 
 clean:
-	rm -rf *.elf *.bin
+	rm -rf *.elf *.bin saves
 
 fclean: clean
 	rm -rf $(TARGET)
