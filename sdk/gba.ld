@@ -16,8 +16,7 @@ MEMORY {
 */
 SECTIONS {
  .text : {
+ KEEP(*(.init_hardware));
  KEEP(*(.text));
- KEEP(*(.screen_driver));
- KEEP(*(.main_function));
  } > rom
 }

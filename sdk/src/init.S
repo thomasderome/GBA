@@ -1,4 +1,4 @@
-.text
+.sect .init_hardware
 .global _stack_init
 
 _stack_init:

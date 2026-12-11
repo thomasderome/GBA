@@ -1,6 +1,5 @@
 #include "../../../include/driver.h"
 
-__attribute__((section(".screen_driver")))
 void dinit(void)
 {
     volatile u16 *hw_lcd_dispcnt_addr = (volatile u16 *)0x04000000; // LCD controller
