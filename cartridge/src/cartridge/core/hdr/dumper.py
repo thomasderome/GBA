@@ -1,4 +1,4 @@
-def decoder_ascii(func) -> str:
+def decoder_ascii(func):
     def wrapper(*args, **kwargs) -> str:
         result = func(*args, **kwargs).decode("ascii")
         return result
