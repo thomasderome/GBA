@@ -16,7 +16,13 @@ MEMORY {
 */
 SECTIONS {
  .text : {
- KEEP(*(.init_hardware));
- KEEP(*(.text));
+    KEEP(*(.init_hardware));
+     __text_start = . ;
+    KEEP(*(.text));
+     __text_stop = . ;
+ } > rom
+ __text_size = SIZEOF(.text);
+ .rodata : {
+    KEEP(*(.rodata));
  } > rom
 }
